@@ -1,0 +1,21 @@
+{
+  "dataset": "Bank_Account_Fraud",
+  "file": "Bank_account_fraud.csv",
+  "rows": 1000000,
+  "columns": 32,
+  "duplicate_rows": 0,
+  "missing_cells": 0,
+  "label_columns": [
+    "fraud_bool"
+  ],
+  "possible_time_columns": [
+    "date_of_birth_distinct_emails_4w"
+  ],
+  "possible_entity_columns": [
+    "customer_age",
+    "has_other_cards",
+    "device_os",
+    "device_distinct_emails_8w",
+    "device_fraud_count"
+  ]
+}

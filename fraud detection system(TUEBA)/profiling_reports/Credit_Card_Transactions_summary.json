@@ -1,0 +1,16 @@
+{
+  "dataset": "Credit_Card_Transactions",
+  "file": "credit_card_transactions.csv",
+  "rows": 24386900,
+  "columns": 15,
+  "duplicate_rows": 66,
+  "missing_cells": 29597425,
+  "label_columns": [],
+  "possible_time_columns": [
+    "Time"
+  ],
+  "possible_entity_columns": [
+    "User",
+    "Card"
+  ]
+}

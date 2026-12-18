@@ -1,0 +1,28 @@
+{
+  "dataset": "PaySim",
+  "rows_audited": 6362620,
+  "missing_cells": 0,
+  "missing_columns": {
+    "step": 0,
+    "type": 0,
+    "amount": 0,
+    "nameOrig": 0,
+    "oldbalanceOrg": 0,
+    "newbalanceOrig": 0,
+    "nameDest": 0,
+    "oldbalanceDest": 0,
+    "newbalanceDest": 0,
+    "isFraud": 0,
+    "isFlaggedFraud": 0
+  },
+  "label_counts": {
+    "isFraud": {
+      "0": 6354407,
+      "1": 8213
+    },
+    "isFlaggedFraud": {
+      "0": 6362604,
+      "1": 16
+    }
+  }
+}

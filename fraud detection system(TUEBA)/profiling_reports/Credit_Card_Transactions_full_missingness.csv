@@ -1,0 +1,16 @@
+column,missing_count,missing_percent
+Errors?,23998469,98.4072
+Zip,2878135,11.802
+Merchant State,2720821,11.1569
+Month,0,0.0
+User,0,0.0
+Card,0,0.0
+Year,0,0.0
+Amount,0,0.0
+Time,0,0.0
+Day,0,0.0
+Use Chip,0,0.0
+Merchant City,0,0.0
+Merchant Name,0,0.0
+MCC,0,0.0
+Is Fraud?,0,0.0
