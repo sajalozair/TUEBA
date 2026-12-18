@@ -1,6 +1,0 @@
-dataset,file,rows,columns,duplicate_rows,missing_cells,label_columns,possible_time_columns,possible_entity_columns
-Bank_Account_Fraud,Bank_account_fraud.csv,1000000,32,0,0,['fraud_bool'],['date_of_birth_distinct_emails_4w'],"['customer_age', 'has_other_cards', 'device_os', 'device_distinct_emails_8w', 'device_fraud_count']"
-Fraud_Detection,Fraud_Detection.csv,555719,23,0,0,['is_fraud'],"['trans_date_trans_time', 'unix_time']",['cc_num']
-Credit_Card_Transactions,credit_card_transactions.csv,24386900,15,66,29597425,[],['Time'],"['User', 'Card']"
-MLG_ULB,creditcard.csv,284807,31,1081,0,['Class'],['Time'],[]
-PaySim,paysim.csv,6362620,11,0,0,['isFraud'],['step'],"['nameOrig', 'nameDest']"
